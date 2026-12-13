@@ -1,5 +1,5 @@
 import type { Inquiry } from "../../generated/prisma/client.js";
-import type { Analysis } from "@scopepilot/shared";
+import type { Analysis, CreateInquiryInput } from "@scopepilot/shared";
 
 export function makeInquiry(overrides: Partial<Inquiry> = {}): Inquiry {
   return {
@@ -38,4 +38,17 @@ export const validAnalysis: Analysis = {
   openQuestions: ["Which spreadsheet tool do you use today?"],
   suggestedNextSteps: ["Schedule a discovery call"],
   completeness: "medium",
+};
+
+export const validInquiryInput: CreateInquiryInput = {
+  name: "Jane Doe",
+  email: "jane@example.com",
+  companyName: "Acme Co",
+  companySize: "11-50",
+  problem: "We track orders in spreadsheets and it keeps breaking.",
+  desiredSolution: "",
+  existingTools: "",
+  websiteUrl: "",
+  budget: "5k-15k",
+  timeline: "1-3-months",
 };
