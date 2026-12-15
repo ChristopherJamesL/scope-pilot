@@ -4,6 +4,5 @@ import { submitInquiry } from "./api";
 export function useSubmitInquiry() {
   return useMutation({
     mutationFn: submitInquiry,
-    onSuccess: (data) => {},
   });
 }
