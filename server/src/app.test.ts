@@ -1,17 +1,8 @@
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect } from "vitest";
 import request from "supertest";
 import { app } from "./app.js";
 
-vi.mock("./features/inquiries/inquiries.repository.ts", () => ({
-  createInquiry: vi.fn(),
-  saveAnalysis: vi.fn(),
-}));
-
-vi.mock("./features/analysis/index.js", () => ({
-  saveAnalysis: vi.fn(),
-}));
-
-describe("App level bahaviour", () => {
+describe("App level behaviour", () => {
   it("returns 400 when the request body is not valid JSON", async () => {
     const res = await request(app)
       .post("/api/inquiries")

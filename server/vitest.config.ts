@@ -5,5 +5,10 @@ export default defineConfig({
     environment: "node",
     include: ["src/**/*.test.ts"],
     clearMocks: true,
+    env: {
+      NODE_ENV: "test",
+      DATABASE_URL:
+        "postgresql://scopepilot:scopepilot@localhost:5432/scopepilot_test",
+    },
   },
 });
