@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
-import { companySizes, createInquirySchema } from "./inquiry.schema.js";
-import type { CreateInquiryInput } from "@scopepilot/shared";
-import z from "zod";
+import { createInquirySchema } from "./inquiry.schema.js";
+import type { CreateInquiryInput } from "./inquiry.schema.js";
+import { z } from "zod";
 
 const validInput: CreateInquiryInput = {
   name: "Jane Doe",
