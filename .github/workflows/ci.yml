@@ -23,6 +23,7 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
 
+      - run: npm install -g npm@12.2.3
       - run: npm ci
       - run: npm run db:generate
       - run: npm run lint
